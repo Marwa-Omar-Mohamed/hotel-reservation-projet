@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription - Mariva Suites</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="carte-blanche">
+
+    <!-- PARTIE GAUCHE -->
+    <div class="partie-gauche">
+        <h1><u><i>Join Mariva Suites</i></u></h1>
+        <p>Create your account and enjoy your stay</p>
+    </div>
+
+    <!-- PARTIE DROITE -->
+    <div class="partie-droite">
+
+        <form action="enregistrer.php" method="POST">
+
+            <h2>Inscription</h2>
+
+            <div class="champ">
+                <label>Nom complet</label>
+                <input type="text" name="nom_cli" placeholder="Votre nom complet" required>
+            </div>
+
+            <div class="champ">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="votre@email.com" required>
+            </div>
+
+            <div class="champ">
+                <label>Mot de passe</label>
+                <input type="password" name="pass" placeholder="Votre mot de passe" required>
+            </div>
+
+            <div class="champ">
+                <label>Téléphone</label>
+                <input type="tel" name="tel" placeholder="77012345" required>
+            </div>
+
+            <div class="champ">
+                <label>Ville</label>
+                <input type="text" name="ville" placeholder="Votre ville" required>
+            </div>
+            <div class="champ">
+                <label>Date de naissance</label>
+                <input type="date" name ="date_naissance" required min="1900-01-01" max="2026-12-31" >
+            </div>
+
+            <button type="submit" class="bouton-bleu">S'inscrire</button>
+
+            <p class="petit-lien">
+                Déjà un compte ?
+                <a href="acceuil.html">Se connecter</a>
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* 1. Paramètres de base pour toute la page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    /* Le dégradé violet/bleu dont tu rêvais */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 2. La carte blanche au milieu */
+.carte-blanche {
+    background-color: white;
+    width: 800px;
+    min-height: 450px;
+    display: flex; /* Pour mettre gauche et droite côte à côte */
+    border-radius: 15px; /* Bords arrondis */
+    overflow: hidden; /* Pour que le dégradé à gauche ne dépasse pas des bords */
+    box-shadow: 0px 10px 30px purple; /* Ombre pour faire joli */
+}
+
+/* 3. Style du côté GAUCHE */
+.partie-gauche {
+    flex: 1; /* Prend la moitié de la place */
+    background: linear-gradient(to bottom, #4facfe 0%, #00f2fe 100%); /* Dégradé bleu clair */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* 4. Style du côté DROIT (Formulaire) */
+.partie-droite {
+    flex: 1; /* Prend l'autre moitié */
+    padding: 50px;
+    background-color: white;
+    overflow-y: auto;
+}
+
+h2 { margin-bottom: 20px; color: #333; }
+
+/* 5. Style des champs de saisie */
+.champ { margin-bottom: 20px; }
+
+.champ label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #666;
+}
+
+.champ input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* 6. Le bouton de championne */
+.bouton-bleu {
+    width: 100%;
+    padding: 12px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.bouton-bleu:hover {
+    background-color: #2563eb; /* Change de couleur au survol */
+}
+
+.petit-lien {
+    font-size: 13px;
+    margin-top: 15px;
+    text-align: center;
+}

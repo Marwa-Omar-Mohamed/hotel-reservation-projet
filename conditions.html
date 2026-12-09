@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariva Suites — Contact</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --cream:#f5f0e8; --green:#2d4a3e; --gold:#c9a96e; --dark:#1a1a1a; --text:#3d3d3d; }
+        body { font-family:'Jost',sans-serif; background:var(--cream); color:var(--text); min-height:100vh; display:flex; flex-direction:column; }
+        nav { display:flex; align-items:center; justify-content:space-between; padding:20px 60px; background:var(--green); }
+        .nav-logo { font-family:'Cormorant Garamond',serif; font-size:24px; font-weight:600; color:white; text-decoration:none; }
+        .nav-back { color:var(--gold); text-decoration:none; font-size:13px; }
+        .nav-back:hover { opacity:.7; }
+        .page-header { background:var(--green); color:white; padding:40px 60px 50px; }
+        .page-header p { font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin-bottom:8px; }
+        .page-header h1 { font-family:'Cormorant Garamond',serif; font-size:38px; }
+        .content { max-width:900px; margin:60px auto; padding:0 40px; flex-grow:1; display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+
+        /* Infos */
+        .info-card { background:white; border-radius:10px; padding:36px; box-shadow:0 2px 16px rgba(0,0,0,.07); display:flex; flex-direction:column; gap:24px; }
+        .info-card h2 { font-family:'Cormorant Garamond',serif; font-size:26px; color:var(--dark); }
+        .info-item { display:flex; gap:14px; align-items:flex-start; }
+        .info-item .icon { font-size:22px; margin-top:2px; }
+        .info-item div { font-size:14px; line-height:1.7; }
+        .info-item strong { display:block; color:var(--gold); font-size:12px; text-transform:uppercase; letter-spacing:1px; margin-bottom:2px; }
+
+        /* Formulaire */
+        .form-card { background:white; border-radius:10px; padding:36px; box-shadow:0 2px 16px rgba(0,0,0,.07); }
+        .form-card h2 { font-family:'Cormorant Garamond',serif; font-size:26px; color:var(--dark); margin-bottom:24px; }
+        .champ { display:flex; flex-direction:column; gap:6px; margin-bottom:18px; }
+        .champ label { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--gold); }
+        .champ input, .champ textarea, .champ select {
+            padding:10px 14px; border:1px solid #e0d8cc; border-radius:6px;
+            font-family:'Jost',sans-serif; font-size:14px; outline:none;
+            background:#faf7f2; transition:border .3s;
+        }
+        .champ input:focus, .champ textarea:focus, .champ select:focus { border-color:var(--green); background:white; }
+        .champ textarea { resize:vertical; min-height:100px; }
+        .btn-send { width:100%; padding:13px; background:var(--green); color:white; border:none; border-radius:6px; font-family:'Jost',sans-serif; font-size:15px; cursor:pointer; transition:background .3s; }
+        .btn-send:hover { background:var(--gold); color:var(--dark); }
+
+        footer { background:var(--dark); color:rgba(255,255,255,.4); text-align:center; padding:24px; font-size:13px; margin-top:60px; }
+
+        @media(max-width:768px) {
+            nav { padding:16px 20px; }
+            .page-header { padding:40px 20px; }
+            .content { grid-template-columns:1fr; padding:0 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-logo">Mariva Suites</a>
+        <a href="index.html" class="nav-back">← Back to Home</a>
+    </nav>
+
+    <div class="page-header">
+        <p>Get in touch</p>
+        <h1>✉️ Contact Us</h1>
+    </div>
+
+    <div class="content">
+
+        <!-- Infos de contact -->
+        <div class="info-card">
+            <h2>Our Information</h2>
+
+            <div class="info-item">
+                <div class="icon">📍</div>
+                <div>
+                    <strong>Address</strong>
+                    Avenue de la République<br>
+                    Djibouti City, Djibouti
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon">📞</div>
+                <div>
+                    <strong>Phone</strong>
+                    +253 21 00 00 00
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon">📧</div>
+                <div>
+                    <strong>Email</strong>
+                    contact@marivasuites.com
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon">🕐</div>
+                <div>
+                    <strong>Reception Hours</strong>
+                    Open 24 hours / 7 days a week
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="icon">🌐</div>
+                <div>
+                    <strong>Website</strong>
+                    www.marivasuites.com
+                </div>
+            </div>
+        </div>
+
+        <!-- Formulaire de contact -->
+        <div class="form-card">
+            <h2>Send a Message</h2>
+
+            <form>
+                <div class="champ">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="champ">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="john@email.com" required>
+                </div>
+                <div class="champ">
+                    <label>Subject</label>
+                    <select>
+                        <option>Reservation Inquiry</option>
+                        <option>General Information</option>
+                        <option>Complaint</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="champ">
+                    <label>Message</label>
+                    <textarea placeholder="Write your message here..."></textarea>
+                </div>
+                <button type="submit" class="btn-send">Send Message →</button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>&copy; 2026 Mariva Suites. All rights reserved.</footer>
+
+</body>
+</html>

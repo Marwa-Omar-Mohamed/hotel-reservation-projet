@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariva Suites — Connexion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylle.css">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0;}
+        :root {
+            --cream: #f5f0e8;
+            --green: #2d4a3e;
+            --gold:  #c9a96e;
+            --dark:  #1a1a1a;
+            --text:  #3d3d3d;
+        }
+
+        body {
+            font-family: 'Jost', sans-serif;
+            background: var(--cream);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 60px;
+            background: var(--green);
+            color: white;
+        }
+
+        .nav-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 24px;
+            font-weight: 600;
+            text-decoration: none;
+            color: white;
+        }
+
+        .nav-links { display: flex; gap: 24px; list-style: none; }
+        .nav-links a { color: white; text-decoration: none; transition: color .3s; }
+        .nav-links a:hover { color: var(--gold); }
+
+        .carte-blanche {
+            display: flex;
+            width: 820px;
+            max-width: 95%;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0,0,0,.15);
+            margin: 60px auto;
+        }
+
+        .partie-gauche {
+            flex: 1;
+            background: var(--green);
+            color: white;
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .partie-gauche h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 32px;
+            font-weight: 600;
+        }
+
+        .partie-gauche p { opacity: .8; font-size: 15px; }
+
+        .badge-admin {
+            display: block;
+            margin-top: 30px;
+            background: rgba(201,169,110,.15);
+            border: 1px solid var(--gold);
+            border-radius: 8px;
+            padding: 14px;
+            font-size: 13px;
+            color: var(--gold);
+            text-decoration: none;
+            transition: background .3s;
+            cursor: pointer;
+        }
+        .badge-admin:hover {
+            background: rgba(201,169,110,.3);
+        }
+
+        .partie-droite {
+            flex: 1;
+            background: white;
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .partie-droite h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            color: var(--dark);
+            margin-bottom: 28px;
+        }
+
+        .champ { margin-bottom: 18px; }
+
+        .champ label {
+            display: block;
+            font-size: 13px;
+            color: var(--text);
+            margin-bottom: 6px;
+        }
+
+        .champ input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-family: 'Jost', sans-serif;
+            font-size: 14px;
+            transition: border .3s;
+            outline: none;
+        }
+
+        .champ input:focus { border-color: var(--green); }
+
+        .bouton-connexion {
+            width: 100%;
+            padding: 12px;
+            background: var(--green);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-family: 'Jost', sans-serif;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background .3s;
+            margin-top: 6px;
+        }
+
+        .bouton-connexion:hover { background: var(--gold); color: var(--dark); }
+
+        .erreur {
+            background: #fdecea;
+            color: #c0392b;
+            border: 1px solid #f5c6cb;
+            border-radius: 6px;
+            padding: 10px 14px;
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+
+        .petit-lien {
+            text-align: center;
+            margin-top: 18px;
+            font-size: 13px;
+            color: var(--text);
+        }
+
+        .petit-lien a { color: var(--green); text-decoration: none; font-weight: 600; }
+        .petit-lien a:hover { color: var(--gold); }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            margin-top: auto;
+        }
+
+        @media (max-width: 640px) {
+            .carte-blanche { flex-direction: column; }
+            .partie-gauche, .partie-droite { padding: 40px 24px; }
+            nav { padding: 16px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-logo">Mariva Suites</a>
+        <ul class="nav-links">
+            <li><a href="index.html#rooms">Rooms</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+        </ul>
+    </nav>
+
+    <div class="carte-blanche">
+
+        <div class="partie-gauche">
+            <h1>Welcome to<br>Mariva Suites</h1>
+            <p>Comfort is only a few clicks away.</p>
+            <p>Connectez-vous pour réserver votre chambre ou gérer l'établissement.</p>
+            <a href="acceuil_admin.php" class="badge-admin">
+                🔐 <strong>Espace Admin</strong><br>
+                Cliquez ici pour accéder au panneau d'administration.
+            </a>
+        </div>
+
+        <div class="partie-droite">
+            <h2>Connexion</h2>
+
+            <!-- Affichage erreur si redirigé depuis acceuil.php -->
+            <?php if (isset($_SESSION['erreur'])): ?>
+                <div class="erreur"><?= htmlspecialchars($_SESSION['erreur']) ?></div>
+                <?php unset($_SESSION['erreur']); ?>
+            <?php endif; ?>
+
+            <form action="acceuil.php" method="POST">
+
+                <div class="champ">
+                    <label>Adresse e-mail</label>
+                    <input type="email" name="email" placeholder="votre@email.com" required>
+                </div>
+
+                <div class="champ">
+                    <label>Mot de passe</label>
+                    <input type="password" name="pass" placeholder="Votre mot de passe" required>
+                </div>
+
+                <button type="submit" class="bouton-connexion">Se connecter</button>
+
+                <p class="petit-lien">
+                    Pas encore de compte ?
+                    <a href="Inscription.html">S'inscrire</a>
+                </p>
+
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Mariva Suites. Tous droits réservés.
+    </footer>
+
+</body>
+</html>
